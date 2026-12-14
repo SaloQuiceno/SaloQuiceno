@@ -67,11 +67,6 @@ y fortaleciendo mis habilidades para crecer como desarrolladora.
 ---
 <h2>📬 Contacto</h2>
 
-<p>
-  <a href="Email:squiceno@groupeseb.com">
-    <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Correo corporativo"/>
-  </a>
-</p>
 
 📧 **Correo:** squiceno@groupeseb.com
 <p align="center">
